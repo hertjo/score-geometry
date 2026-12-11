@@ -53,7 +53,7 @@ comparison. Both also write quick-look plots to `output/draft-figures/`. `train_
 one-seed smoke test that overwrites the learned results and is not the reported run;
 `train_learned_score.py --refresh-oracle` recomputes only the deterministic oracle rows of an existing run.
 
-The paper's figures were drawn with Splinx, the author's figure tool, which is not public yet; `make figures` needs it
+The paper's figures were drawn with Splinx, the author's figure tool; `make figures` needs it
 (`SPLINX_PYTHON`, `SPLINX_CLI`). Every number in the figures comes from the CSV files in `results/`, which the
 experiments above regenerate, and the experiment scripts also write quick-look plots to `output/draft-figures/`.
 `python scripts/plot_figures.py [results_dir] [figures_dir] [name ...]` draws a subset.
